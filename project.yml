@@ -1,0 +1,32 @@
+name: HamsterStickers
+options:
+  bundleIdPrefix: com.gili
+  deploymentTarget:
+    iOS: "15.0"
+settings:
+  base:
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    CODE_SIGNING_ALLOWED: "NO"
+targets:
+  HamsterStickers:
+    type: application.messages
+    platform: iOS
+    sources: []
+    settings:
+      base:
+        INFOPLIST_FILE: App/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.gili.hamsterstickers
+    dependencies:
+      - target: StickerPackExtension
+  StickerPackExtension:
+    type: app-extension.messages-sticker-pack
+    platform: iOS
+    sources:
+      - path: StickerPackExtension/Stickers.xcassets
+    settings:
+      base:
+        INFOPLIST_FILE: StickerPackExtension/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.gili.hamsterstickers.StickerPackExtension
+        ASSETCATALOG_COMPILER_APPICON_NAME: "iMessage App Icon"

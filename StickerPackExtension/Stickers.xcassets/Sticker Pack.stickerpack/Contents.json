@@ -1,0 +1,413 @@
+{
+  "info": {
+    "version": 1,
+    "author": "xcode"
+  },
+  "properties": {
+    "grid-size": "regular"
+  },
+  "stickers": [
+    {
+      "filename": "hamster_001.sticker"
+    },
+    {
+      "filename": "hamster_002.sticker"
+    },
+    {
+      "filename": "hamster_003.sticker"
+    },
+    {
+      "filename": "hamster_004.sticker"
+    },
+    {
+      "filename": "hamster_005.sticker"
+    },
+    {
+      "filename": "hamster_006.sticker"
+    },
+    {
+      "filename": "hamster_007.sticker"
+    },
+    {
+      "filename": "hamster_008.sticker"
+    },
+    {
+      "filename": "hamster_009.sticker"
+    },
+    {
+      "filename": "hamster_010.sticker"
+    },
+    {
+      "filename": "hamster_011.sticker"
+    },
+    {
+      "filename": "hamster_012.sticker"
+    },
+    {
+      "filename": "hamster_013.sticker"
+    },
+    {
+      "filename": "hamster_014.sticker"
+    },
+    {
+      "filename": "hamster_015.sticker"
+    },
+    {
+      "filename": "hamster_016.sticker"
+    },
+    {
+      "filename": "hamster_017.sticker"
+    },
+    {
+      "filename": "hamster_018.sticker"
+    },
+    {
+      "filename": "hamster_019.sticker"
+    },
+    {
+      "filename": "hamster_020.sticker"
+    },
+    {
+      "filename": "hamster_021.sticker"
+    },
+    {
+      "filename": "hamster_022.sticker"
+    },
+    {
+      "filename": "hamster_023.sticker"
+    },
+    {
+      "filename": "hamster_024.sticker"
+    },
+    {
+      "filename": "hamster_025.sticker"
+    },
+    {
+      "filename": "hamster_026.sticker"
+    },
+    {
+      "filename": "hamster_027.sticker"
+    },
+    {
+      "filename": "hamster_028.sticker"
+    },
+    {
+      "filename": "hamster_029.sticker"
+    },
+    {
+      "filename": "hamster_030.sticker"
+    },
+    {
+      "filename": "hamster_031.sticker"
+    },
+    {
+      "filename": "hamster_032.sticker"
+    },
+    {
+      "filename": "hamster_033.sticker"
+    },
+    {
+      "filename": "hamster_034.sticker"
+    },
+    {
+      "filename": "hamster_035.sticker"
+    },
+    {
+      "filename": "hamster_036.sticker"
+    },
+    {
+      "filename": "hamster_037.sticker"
+    },
+    {
+      "filename": "hamster_038.sticker"
+    },
+    {
+      "filename": "hamster_039.sticker"
+    },
+    {
+      "filename": "hamster_040.sticker"
+    },
+    {
+      "filename": "hamster_041.sticker"
+    },
+    {
+      "filename": "hamster_042.sticker"
+    },
+    {
+      "filename": "hamster_043.sticker"
+    },
+    {
+      "filename": "hamster_044.sticker"
+    },
+    {
+      "filename": "hamster_045.sticker"
+    },
+    {
+      "filename": "hamster_046.sticker"
+    },
+    {
+      "filename": "hamster_047.sticker"
+    },
+    {
+      "filename": "hamster_048.sticker"
+    },
+    {
+      "filename": "hamster_049.sticker"
+    },
+    {
+      "filename": "hamster_050.sticker"
+    },
+    {
+      "filename": "hamster_051.sticker"
+    },
+    {
+      "filename": "hamster_052.sticker"
+    },
+    {
+      "filename": "hamster_053.sticker"
+    },
+    {
+      "filename": "hamster_054.sticker"
+    },
+    {
+      "filename": "hamster_055.sticker"
+    },
+    {
+      "filename": "hamster_056.sticker"
+    },
+    {
+      "filename": "hamster_057.sticker"
+    },
+    {
+      "filename": "hamster_058.sticker"
+    },
+    {
+      "filename": "hamster_059.sticker"
+    },
+    {
+      "filename": "hamster_060.sticker"
+    },
+    {
+      "filename": "hamster_061.sticker"
+    },
+    {
+      "filename": "hamster_062.sticker"
+    },
+    {
+      "filename": "hamster_063.sticker"
+    },
+    {
+      "filename": "hamster_064.sticker"
+    },
+    {
+      "filename": "hamster_065.sticker"
+    },
+    {
+      "filename": "hamster_066.sticker"
+    },
+    {
+      "filename": "hamster_067.sticker"
+    },
+    {
+      "filename": "hamster_068.sticker"
+    },
+    {
+      "filename": "hamster_069.sticker"
+    },
+    {
+      "filename": "hamster_070.sticker"
+    },
+    {
+      "filename": "hamster_071.sticker"
+    },
+    {
+      "filename": "hamster_072.sticker"
+    },
+    {
+      "filename": "hamster_073.sticker"
+    },
+    {
+      "filename": "hamster_074.sticker"
+    },
+    {
+      "filename": "hamster_075.sticker"
+    },
+    {
+      "filename": "hamster_076.sticker"
+    },
+    {
+      "filename": "hamster_077.sticker"
+    },
+    {
+      "filename": "hamster_078.sticker"
+    },
+    {
+      "filename": "hamster_079.sticker"
+    },
+    {
+      "filename": "hamster_080.sticker"
+    },
+    {
+      "filename": "hamster_081.sticker"
+    },
+    {
+      "filename": "hamster_082.sticker"
+    },
+    {
+      "filename": "hamster_083.sticker"
+    },
+    {
+      "filename": "hamster_084.sticker"
+    },
+    {
+      "filename": "hamster_085.sticker"
+    },
+    {
+      "filename": "hamster_086.sticker"
+    },
+    {
+      "filename": "hamster_087.sticker"
+    },
+    {
+      "filename": "hamster_088.sticker"
+    },
+    {
+      "filename": "hamster_089.sticker"
+    },
+    {
+      "filename": "hamster_090.sticker"
+    },
+    {
+      "filename": "hamster_091.sticker"
+    },
+    {
+      "filename": "hamster_092.sticker"
+    },
+    {
+      "filename": "hamster_093.sticker"
+    },
+    {
+      "filename": "hamster_094.sticker"
+    },
+    {
+      "filename": "hamster_095.sticker"
+    },
+    {
+      "filename": "hamster_096.sticker"
+    },
+    {
+      "filename": "hamster_097.sticker"
+    },
+    {
+      "filename": "hamster_098.sticker"
+    },
+    {
+      "filename": "hamster_099.sticker"
+    },
+    {
+      "filename": "hamster_100.sticker"
+    },
+    {
+      "filename": "hamster_101.sticker"
+    },
+    {
+      "filename": "hamster_102.sticker"
+    },
+    {
+      "filename": "hamster_103.sticker"
+    },
+    {
+      "filename": "hamster_104.sticker"
+    },
+    {
+      "filename": "hamster_105.sticker"
+    },
+    {
+      "filename": "hamster_106.sticker"
+    },
+    {
+      "filename": "hamster_107.sticker"
+    },
+    {
+      "filename": "hamster_108.sticker"
+    },
+    {
+      "filename": "hamster_109.sticker"
+    },
+    {
+      "filename": "hamster_110.sticker"
+    },
+    {
+      "filename": "hamster_111.sticker"
+    },
+    {
+      "filename": "hamster_112.sticker"
+    },
+    {
+      "filename": "hamster_113.sticker"
+    },
+    {
+      "filename": "hamster_114.sticker"
+    },
+    {
+      "filename": "hamster_115.sticker"
+    },
+    {
+      "filename": "hamster_116.sticker"
+    },
+    {
+      "filename": "hamster_117.sticker"
+    },
+    {
+      "filename": "hamster_118.sticker"
+    },
+    {
+      "filename": "hamster_119.sticker"
+    },
+    {
+      "filename": "hamster_120.sticker"
+    },
+    {
+      "filename": "hamster_121.sticker"
+    },
+    {
+      "filename": "hamster_122.sticker"
+    },
+    {
+      "filename": "hamster_123.sticker"
+    },
+    {
+      "filename": "hamster_124.sticker"
+    },
+    {
+      "filename": "hamster_125.sticker"
+    },
+    {
+      "filename": "hamster_126.sticker"
+    },
+    {
+      "filename": "hamster_127.sticker"
+    },
+    {
+      "filename": "hamster_128.sticker"
+    },
+    {
+      "filename": "hamster_129.sticker"
+    },
+    {
+      "filename": "hamster_130.sticker"
+    },
+    {
+      "filename": "hamster_131.sticker"
+    },
+    {
+      "filename": "hamster_132.sticker"
+    },
+    {
+      "filename": "hamster_133.sticker"
+    },
+    {
+      "filename": "hamster_134.sticker"
+    }
+  ]
+}
